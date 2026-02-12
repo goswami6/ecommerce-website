@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  /* Theme Colors */
+  --color-brand-green: #678E61;
+  --color-brand-dark: #4F6D4A;
+  --color-brand-cream: #E9EED9;
+  --color-brand-gold: #E6B325;
+  --color-brand-black: #2D332C;
+
+  /* Fonts */
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui;
+  --font-body: "Outfit", sans-serif;
+}
+
